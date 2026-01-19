@@ -1,5 +1,5 @@
 const url = "https://api.openweathermap.org/data/2.5/"
-const key = "1840b4c3c31fc5a3ee9a8ce4950a42ee"
+const key = "xxx"
 const app = document.getElementById(".app")
 
 
@@ -39,3 +39,4 @@ const displayResult = (result) =>{
 
 const searchBar = document.getElementById("searchBar")
 searchBar.addEventListener("keypress", setQuery)
+
