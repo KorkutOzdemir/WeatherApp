@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body{
+    background-image: url(bg2\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: unset;
+    height: 100vh;
+    color: wheat;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: rgb(0, 0, 0, 0.6);
+    height: 100vh;
+}
+
+h1{
+    font-size: 60px;
+    margin-top: 50px;
+    text-shadow: 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+input{
+    width: 60%;
+    padding: 15px;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid orange;
+    margin-top: 20px;
+    outline: 0;
+    color: rgba(255, 255, 255, 0.589);
+    font-size: 40px;
+    text-align: center;
+}
+
+.city{
+    font-size: 40px;
+    margin-top: 50px;
+    color: whitesmoke;
+    font-weight: 500;
+    text-shadow: 1px 3px rgba(0, 0, 0, 0.514);
+}
+
+.temp{
+    font-size: 70px;
+    margin-top: 20px;
+    color: whitesmoke;
+    font-weight: 600;
+    text-shadow: 1px 3px black;
+}
+
+.others{
+    font-size: 40px;
+    margin-top: 5px;
+    color: whitesmoke;
+    font-weight: 300;
+    text-shadow: 1px 3px black;
+}
+
+.app{
+    display: none;
+}
+
+@media(min-width: 800px){
+    .city{
+        font-size: 60px;
+    }
+    .temp{
+        font-size: 100px;
+        margin-top: 40px;
+    }
+    .others{
+        font-size: 50px;
+
+    }
+}
